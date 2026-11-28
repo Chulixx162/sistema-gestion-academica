@@ -9,4 +9,5 @@ __all__ = [
     "FormacionTitulada",
     "Modalidad",
     "Persona",
+    "Profesor",
 ]
