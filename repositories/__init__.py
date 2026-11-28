@@ -1,3 +1,3 @@
-from .profesor_repositorio import ProfesorRepositorio
+from .curso_repository import CursoRepository
 
-__all__ = ["ProfesorRepositorio"]
+__all__ = ["CursoRepository"]

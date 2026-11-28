@@ -1,3 +1,3 @@
-from .profesor_servicio import ProfesorServicio
+from .curso_service import CursoService
 
-__all__ = ["ProfesorServicio"]
+__all__ = ["CursoService"]
